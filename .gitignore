@@ -1,0 +1,6 @@
+# Личное: не публикуется
+my-rules.md
+**/passports/*
+!**/passports/_template.md
+.DS_Store
+node_modules/
